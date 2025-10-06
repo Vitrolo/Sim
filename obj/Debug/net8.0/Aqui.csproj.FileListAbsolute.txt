@@ -1,0 +1,14 @@
+C:\Users\Aluno\Desktop\Aqui\bin\Debug\net8.0\Aqui.exe
+C:\Users\Aluno\Desktop\Aqui\bin\Debug\net8.0\Aqui.deps.json
+C:\Users\Aluno\Desktop\Aqui\bin\Debug\net8.0\Aqui.runtimeconfig.json
+C:\Users\Aluno\Desktop\Aqui\bin\Debug\net8.0\Aqui.dll
+C:\Users\Aluno\Desktop\Aqui\bin\Debug\net8.0\Aqui.pdb
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.AssemblyInfoInputs.cache
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.AssemblyInfo.cs
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.dll
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\refint\Aqui.dll
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.pdb
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\Aqui.genruntimeconfig.cache
+C:\Users\Aluno\Desktop\Aqui\obj\Debug\net8.0\ref\Aqui.dll
